@@ -1,6 +1,0 @@
-![Webuul-Splash drawio](https://github.com/joshpas24/Webuul/assets/125530122/a20dc2de-ab37-4a70-b1ba-1c4fbc13261f)
-![Webuul-Log In drawio](https://github.com/joshpas24/Webuul/assets/125530122/431eadd2-5ee6-4f2e-b1b3-ab9cc22b0ee1)
-![Webuul-Sign Up drawio](https://github.com/joshpas24/Webuul/assets/125530122/ea47bdd7-db25-40ff-ba80-957548b6d6bd)
-![Webuul-Markets drawio](https://github.com/joshpas24/Webuul/assets/125530122/fb3fe3f5-9150-4a6c-b613-e7b77f876fed)
-![Webuul-Portfolio drawio](https://github.com/joshpas24/Webuul/assets/125530122/c1200077-27ee-47a4-96b7-c331f1956ccd)
-![Webuul-Trade drawio](https://github.com/joshpas24/Webuul/assets/125530122/d76d147f-49fd-4fed-99be-d9a65a43fd07)
