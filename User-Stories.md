@@ -58,7 +58,7 @@ As a logged in user, I want to be able to delete a holding in my portfolio.
 
 ## Read Stock Details
 As a logged in user, I want to be able to view stock details.
-* When I'm on the stock details page:
+* When I'm on the /stock_details page:
    * On the left side of my screen:
       * I can view a graph showing the fluctuations of stock's price over specified time periods. I can toggle the time period between 1 Day, 1 Week, 1 Month, 1 Year, Month-to-Date (MTD), Year-to-Date (YTD), & Inception.
       * I can view an about section which provides an overview of the company.
@@ -69,22 +69,22 @@ As a logged in user, I want to be able to view stock details.
 
 ### Create Watchlist
 As a logged in user, I want to be able to create a watchlist:
-* When I'm on a stock details page:
+* When I'm on a /stock_details page:
    * On the right side of a screen:
       * I can click the plus button to the right of the Watchlist dropdown toggle to create a new watchlist. This will open a modal which allows me to name the list
 ### Read Watchlist
 As a logged in user, I want to be able to view my watchlist(s):
-* When I'm on a stock details page:
+* When I'm on a /stock_details page:
    * On the right side of the screen:
       * I can click the Watchlist dropdown toggle to view all my current lists. Each list will also have its own dropdown toggle in order to view the stocks within that list. Each line item within the list will show the ticker, current price, and a trash icon.
 ### Update Watchlist
 As a logged in user, I want to be able to update my watchlist(s):
-* When I'm on a stock details page:
+* When I'm on a /stock_details page:
    * Above the right side of the chart:
       * I can easily add the specified stock to any list by clicking the plus button. If multiple lists are available, this should open a modal which allows me to choose which of my lists I want this stock added to.
 ### Delete Watchlist
 As a logged in user, I want to be able to delete my watchlist(s):
-* When I'm on a stock details page:
+* When I'm on a /stock_details page:
    * On the right side of the screen:
       * After clicking on the Watchlists dropdown toggle, I can click the trashcan icon to the right of the list dropdown toggle to delete the specified list. This will prompt a modal to confirm or cancel the deletion.
 
