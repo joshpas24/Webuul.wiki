@@ -67,7 +67,7 @@ As a logged in user, I want to be able to view my portfolio.
       * I can view a graph showing the fluctuations of my portfolio's total market value over specified time periods. I can toggle the time period between 1 Day, 1 Week, 1 Month, 1 Year, Month-to-Date (MTD), Year-to-Date (YTD), & Inception.
       * I can view my best & worst performers below the chart. These lists should be limited to 5.
 ### Update Portfolio
-As a logged in user, I want to be able to update my portfolio.
+As a logged in user, I want to be able to update my portfolio composition.
 * When I'm on any page, I can click the wallet button on the right side of my navigation bar to add more to my cash available.
 * When I'm on a stock details page:
    * On the right hand side of the screen:
