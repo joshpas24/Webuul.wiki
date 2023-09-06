@@ -44,12 +44,12 @@ As a logged in user, I want to be able to view my portfolio.
 ### Update Portfolio
 As a logged in user, I want to be able to update my portfolio composition.
 * When I'm on any page, I can click the wallet button on the right side of my navigation bar to add more to my cash available.
-* When I'm on a stock details page:
+* When I'm on a /stock_details page:
    * On the right hand side of the screen:
       * I can buy a stock to add to my portfolio and adjust the amount of shares/total price depending on the cash available.
 ### Delete Portfolio
 As a logged in user, I want to be able to delete a holding in my portfolio.
-* When I'm on a stock details page:
+* When I'm on a /stock_details page:
    * On the right hand side of the screen:
       * I can sell a stock from my portfolio and adjust the amount of shares/total price depending on the amount held within my portfolio.
 
