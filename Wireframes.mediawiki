@@ -1,11 +1,7 @@
-![Webuul-Splash drawio](https://github.com/joshpas24/Webuul/assets/125530122/34ec1666-c3a0-4903-b11c-d2f1343dc590)
 
-![Webuul-Log In drawio](https://github.com/joshpas24/Webuul/assets/125530122/c3183cd1-1e29-43b6-8752-761168cc2729)
-
-![Webuul-Sign Up drawio](https://github.com/joshpas24/Webuul/assets/125530122/dfb17c98-730a-4f40-b79c-4bfae29b7bf5)
-
-![Webuul-Markets drawio](https://github.com/joshpas24/Webuul/assets/125530122/df91a4b0-9c28-47ef-ba39-2318154c8662)
-
-![Webuul-Portfolio drawio](https://github.com/joshpas24/Webuul/assets/125530122/4ad9977f-f2a3-40bc-8037-d24912e13e0c)
-
-![Webuul-Trade drawio](https://github.com/joshpas24/Webuul/assets/125530122/f8093fa4-e025-4e32-a659-f16b44ebadde)
+<img width="760" alt="Screen Shot 2023-09-06 at 11 00 04 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/8b05da9b-904c-437d-8e38-1e03dc7b0b25">
+<img width="758" alt="Screen Shot 2023-09-06 at 11 00 17 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/7a4a4f5d-aafe-4e4c-9155-e486f5936a3f">
+<img width="759" alt="Screen Shot 2023-09-06 at 11 00 36 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/79916de4-dd5a-41b0-b0d6-676209ba254a">
+<img width="759" alt="Screen Shot 2023-09-06 at 11 00 51 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/de60b30f-d7e1-43c2-98a2-4ba5ef7b0e82">
+<img width="759" alt="Screen Shot 2023-09-06 at 11 01 02 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/a8a4e15b-c0a6-4491-bb12-bd47f34db574">
+<img width="761" alt="Screen Shot 2023-09-06 at 11 01 20 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/d2cb2011-c74e-4527-8cd7-4c1dbd67c089">
