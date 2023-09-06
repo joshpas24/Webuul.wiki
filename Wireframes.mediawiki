@@ -1,7 +1,8 @@
 
-<img width="760" alt="Screen Shot 2023-09-06 at 11 00 04 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/8b05da9b-904c-437d-8e38-1e03dc7b0b25">
-<img width="758" alt="Screen Shot 2023-09-06 at 11 00 17 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/7a4a4f5d-aafe-4e4c-9155-e486f5936a3f">
-<img width="759" alt="Screen Shot 2023-09-06 at 11 00 36 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/79916de4-dd5a-41b0-b0d6-676209ba254a">
-<img width="759" alt="Screen Shot 2023-09-06 at 11 00 51 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/de60b30f-d7e1-43c2-98a2-4ba5ef7b0e82">
-<img width="759" alt="Screen Shot 2023-09-06 at 11 01 02 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/a8a4e15b-c0a6-4491-bb12-bd47f34db574">
-<img width="761" alt="Screen Shot 2023-09-06 at 11 01 20 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/d2cb2011-c74e-4527-8cd7-4c1dbd67c089">
+
+<img width="760" alt="Screen Shot 2023-09-06 at 11 00 04 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/69b1ece4-7481-4304-ba66-d3f66fe81335">
+<img width="758" alt="Screen Shot 2023-09-06 at 11 00 17 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/93f61082-e158-4f02-93e1-b8134ece7cf6">
+<img width="759" alt="Screen Shot 2023-09-06 at 11 00 35 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/18588342-fa5d-49e8-a6a9-a7dc5ae5977f">
+<img width="759" alt="Screen Shot 2023-09-06 at 11 00 36 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/57e08cfa-84fb-482b-a1b3-ba7e485d9a3b">
+<img width="759" alt="Screen Shot 2023-09-06 at 11 01 02 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/7f9a2336-b9a1-44b4-bd39-3d7c822744d3">
+<img width="761" alt="Screen Shot 2023-09-06 at 11 01 20 AM" src="https://github.com/joshpas24/Webuul/assets/125530122/0fecff5b-1e0d-4d74-9d1e-7be8c4ed300c">
